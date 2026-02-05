@@ -20,7 +20,7 @@ This project demonstrates client-side routing in React, where navigation between
 ---
 
 ## Project Structure
-
+```text
 Client-Side-Routing/
 └── subexpt2-linkcomp/
     ├── src/
@@ -33,19 +33,3 @@ Client-Side-Routing/
     │   └── index.css
     ├── package.json
     └── vite.config.js
-
----
-
-## Features
-- Client-side navigation without page reload
-- Routing using React Router
-- Modular, component-based structure
-- Clean and simple UI
-
----
-
-## Installation & Execution
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/ShionShibu/Client-Side-Routing.git
